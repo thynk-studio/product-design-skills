@@ -2,7 +2,7 @@
 
 Portable skills for product designers who work with AI: strategy, research, product design, critique, case studies and CVs.
 
-Written from my own practice, tested in practical use. *More skills will be added regularly.**
+Written from my own practice, tested in practical use. More skills will be added regularly.
 
 ## The skills
 
