@@ -1,5 +1,5 @@
 ---
-name: design-critic
+name: portfolio-design-critic
 description: >
   Review and critique UX/UI design portfolios and case studies with a recruiter
   and hiring manager perspective. Use this when reviewing portfolios, evaluating
